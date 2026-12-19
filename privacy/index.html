@@ -47,7 +47,7 @@
 <li>Jam Free has no account. We never ask for your name, email address, contacts, photos or precise location.</li>
 <li>Your levels, stars and settings are saved on your device only.</li>
 <li>The free game shows ads from Google AdMob. Google may use your device's advertising identifier only if you allow tracking on iPhone, and asks for consent first where the law requires it.</li>
-<li>We use Google Firebase for anonymous game statistics, crash reports and speed measurements. In regions that require consent, statistics start only after you agree.</li>
+<li>We use Google Firebase for game statistics, crash reports and speed measurements, which we do not link to your identity. In regions that require consent, statistics start only after you agree.</li>
 <li>Purchases are handled by Apple. We never see your payment details.</li>
 <li>You can change your choices at any time in the game under Settings &gt; Privacy choices.</li>
 </ul>
@@ -63,7 +63,7 @@
 <p>Jam Free stores the following on your device only, using the standard storage that iOS provides to apps:</p>
 <ul>
 <li>your game progress (unlocked levels and stars per level);</li>
-<li>your settings (sound, music, ambience, haptics, graphics quality and the daily reminder);</li>
+<li>your settings (sound, music, ambience, haptics and the daily reminder);</li>
 <li>your privacy choices, and a count of cleared levels used to space out ads;</li>
 <li>whether you own Remove Ads.</li>
 </ul>
@@ -84,6 +84,7 @@
 <li><strong>product interaction data</strong>, such as app launches, taps and video views;</li>
 <li><strong>diagnostic data</strong>, such as crash logs and performance data (for example launch time).</li>
 </ul>
+<p>Because Google ties this data to device identifiers, Jam Free&rsquo;s App Store privacy label lists it as <em>linked to you</em>, and the identifiers, advertising data, product interactions and coarse location that Google can use with the advertising identifier as <em>used to track you</em>. Jam Free has no account, so we never learn who you are.</p>
 <p>Google uses this data under its own terms and privacy policy and acts as an independent controller for some of it. Learn more at <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">How Google uses information from sites or apps that use its services</a> and in the <a href="https://policies.google.com/privacy" rel="noopener">Google Privacy Policy</a>. Depending on your consent choices, ads may be served by Google or by third-party ad partners that Google works with.</p>
 <p>If you buy <strong>Remove Ads</strong>, interstitial ads are turned off permanently. Rewarded videos stay available so that you can still choose them.</p>
 
@@ -96,7 +97,7 @@
 <h2 id="firebase">Game statistics, crash reports and speed: Google Firebase</h2>
 <p>We use services from Google Firebase to understand how the game is played and to fix problems. We do not link this data to your identity, we do not use it for advertising, and Firebase Analytics in Jam Free is set never to collect the advertising identifier and to send no ad-personalisation signals.</p>
 <h3>Firebase Analytics (Google Analytics for Firebase)</h3>
-<p>The game sends a fixed list of game events, such as the first launch, finishing the tutorial, starting, clearing or failing a level (with the level number, stars, moves, seconds taken, hints used and hearts left), using a hint, losing a heart, choosing or finishing a reward video, an ad being shown, buying or restoring Remove Ads (without the price), and how long a session lasted. The game never sends names, email addresses, free text or device identifiers in these events. Firebase also records an app instance identifier, the device model, operating system version, app version, language and approximate region derived from the IP address, together with its own automatic events such as the first open and session start.</p>
+<p>The game sends a fixed list of game events, such as the first launch, finishing the tutorial, starting, clearing or failing a level (with the level number, stars, moves, seconds taken, hints used and hearts left), using a hint, losing a heart, choosing or finishing a reward video, an ad being shown, buying or restoring Remove Ads (an event that says only that the purchase or restore happened, without the price, payment details or your Apple Account), and how long a session lasted. The game never sends names, email addresses, free text or device identifiers in these events. Firebase also records an app instance identifier and may read the identifier for vendor (IDFV), an identifier that iOS gives to all apps from the same developer on your device, plus the device model, operating system version, app version, language and approximate region derived from the IP address, together with its own automatic events such as the first open and session start.</p>
 <p>Outside regions that require consent, statistics are on by default. Inside those regions, statistics are collected only after you agree. You can switch statistics on or off at any time in <strong>Settings &gt; Privacy choices</strong>.</p>
 <h3>Firebase Crashlytics</h3>
 <p>If the app crashes, Crashlytics sends a crash report with the stack trace, the device model, operating system version, app version and a Crashlytics installation identifier, so that we can fix the bug. Crash reports are on unless you switch statistics off in Settings &gt; Privacy choices. We rely on our legitimate interest in keeping the game stable for this.</p>
@@ -107,7 +108,7 @@
 <p>Read more in <a href="https://firebase.google.com/support/privacy" rel="noopener">Privacy and Security in Firebase</a>.</p>
 
 <h2 id="purchases">Purchases</h2>
-<p>Jam Free offers one in-app purchase, <strong>Remove Ads</strong>, a one-time (non-consumable) purchase. Payment is handled entirely by Apple through the App Store. We never receive your name, Apple Account details or payment details. Apple tells the game only that the purchase is valid, and the game saves that you own Remove Ads on your device. Refunds are handled by Apple under Apple's policies. See Apple's <a href="https://www.apple.com/legal/privacy/" rel="noopener">Privacy Policy</a>.</p>
+<p>Jam Free offers one in-app purchase, <strong>Remove Ads</strong>, a one-time (non-consumable) purchase. Payment is handled entirely by Apple through the App Store. We never receive your name, Apple Account details or payment details. Apple tells the game only that the purchase is valid, and the game saves that you own Remove Ads on your device. When statistics are on, the game also sends Firebase Analytics an event saying that Remove Ads was bought or restored, without the price, payment details or your Apple Account. Refunds are handled by Apple under Apple's policies. See Apple's <a href="https://www.apple.com/legal/privacy/" rel="noopener">Privacy Policy</a>.</p>
 
 <h2 id="other">Other features</h2>
 <ul>
@@ -118,16 +119,19 @@
 </ul>
 
 <h2 id="table">Data at a glance</h2>
+<p>This table matches the answers in Jam Free&rsquo;s App Store privacy label. &ldquo;Linked to you&rdquo; follows Apple&rsquo;s definition, where data tied to a device identifier counts as linked even though Jam Free has no account. &ldquo;Used to track you&rdquo; applies only if you allow tracking when iOS asks.</p>
 <div class="table-wrap"><table>
-<thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th><th>Linked to you?</th></tr></thead>
+<thead><tr><th>Data</th><th>Collected by</th><th>Purpose</th><th>Linked to you?</th><th>Used to track you?</th></tr></thead>
 <tbody>
-<tr><td>Advertising identifier (IDFA), only if you allow tracking</td><td>Google AdMob</td><td>Third-party advertising, measurement</td><td>Used for tracking when you allow it</td></tr>
-<tr><td>Other device identifiers, IP address, coarse location</td><td>Google AdMob, Firebase</td><td>Advertising, analytics, fraud prevention</td><td>Not linked to your identity by us</td></tr>
-<tr><td>Ad interactions and product interactions</td><td>Google AdMob, Firebase Analytics</td><td>Advertising, analytics</td><td>No</td></tr>
-<tr><td>Game events (levels, hints, hearts, sessions)</td><td>Firebase Analytics</td><td>Analytics, improving the game</td><td>No</td></tr>
-<tr><td>Crash and performance data</td><td>Firebase Crashlytics, Performance Monitoring, AdMob</td><td>App functionality, analytics</td><td>No</td></tr>
-<tr><td>Purchase status (Remove Ads)</td><td>Stored on your device; Apple handles payment</td><td>Providing the purchase</td><td>No (we hold none)</td></tr>
-<tr><td>Progress, settings, privacy choices</td><td>Stored on your device only</td><td>Running the game</td><td>Not collected</td></tr>
+<tr><td>Device identifiers: the advertising identifier (IDFA, only if you allow tracking), the identifier for vendor (IDFV), app instance and installation identifiers</td><td>Google AdMob, Firebase</td><td>Third-party advertising, analytics, app functionality</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+<tr><td>Coarse location, derived from your IP address</td><td>Google AdMob, Firebase Analytics, Performance Monitoring</td><td>Third-party advertising, analytics</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+<tr><td>Product interactions: game events (levels, hints, hearts, sessions), app launches, taps, video views</td><td>Google AdMob, Firebase Analytics</td><td>Third-party advertising, analytics</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+<tr><td>Advertising data: ads you have seen and rewarded videos you chose</td><td>Google AdMob, Firebase Analytics</td><td>Third-party advertising, analytics</td><td>Yes</td><td>Yes, if you allow tracking</td></tr>
+<tr><td>Purchase history: that Remove Ads was bought or restored, without the price</td><td>Firebase Analytics, when statistics are on (Apple handles the payment)</td><td>Analytics</td><td>No</td><td>No</td></tr>
+<tr><td>Crash data</td><td>Firebase Crashlytics, Google AdMob</td><td>App functionality, analytics, and Google&rsquo;s advertising</td><td>No</td><td>No</td></tr>
+<tr><td>Performance data, such as launch and level loading time</td><td>Firebase Performance Monitoring, Google AdMob</td><td>App functionality, analytics, and Google&rsquo;s advertising</td><td>Yes</td><td>No</td></tr>
+<tr><td>Other diagnostic data, such as device model and iOS version</td><td>Firebase Crashlytics, Firebase</td><td>App functionality, analytics</td><td>No</td><td>No</td></tr>
+<tr><td>Progress, settings, privacy choices, Remove Ads owned</td><td>Stored on your device only</td><td>Running the game</td><td>Not collected</td><td>No</td></tr>
 </tbody>
 </table></div>
 
