@@ -59,6 +59,7 @@ h1,h2,h3{font-family:var(--serif);font-weight:600;letter-spacing:-.01em;line-hei
   border:1px solid transparent;transition:transform .15s,background .2s,color .2s}
 .btn:hover{transform:translateY(-1px)}
 .btn-gold{background:var(--gold-bright);color:var(--cream-ink)}
+.btn svg{width:18px;height:18px;fill:currentColor}
 .btn-gold:hover{background:var(--cream);color:var(--cream-ink)}
 .btn-ghost{border-color:var(--line);color:var(--cream)}
 .btn-ghost:hover{border-color:var(--gold);color:var(--cream)}
